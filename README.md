@@ -21,7 +21,7 @@
 ```js
 const CollectQueeen = {
   code:[Javascript, Html, css],
-  tools:[React, Material-UI]
+  tools:[React, Vite]
 }
 ```
 
